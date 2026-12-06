@@ -212,7 +212,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git",
-                    "commit": "827f1b76046d0e344b11efba2f74f181f6438669"
+                    "commit": "f2c2636d9874e413f1eb403d88eff18927b41c03"
                 },
                 {
                     "type": "git",
