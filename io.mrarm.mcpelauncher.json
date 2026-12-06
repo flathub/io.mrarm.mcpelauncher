@@ -6,6 +6,29 @@
     "sdk-extensions": [
         "org.freedesktop.Sdk.Extension.llvm21"
     ],
+    "add-extensions": {
+        "org.freedesktop.Platform.Compat.i386": {
+            "directory": "lib/i386-linux-gnu",
+            "version": "25.08"
+        },
+        "org.freedesktop.Platform.Compat.i386.Debug": {
+            "directory": "lib/debug/lib/i386-linux-gnu",
+            "version": "25.08",
+            "no-autodownload": true
+        },
+        "org.freedesktop.Platform.GL32": {
+            "directory": "lib/i386-linux-gnu/GL",
+            "version": "25.08",
+            "versions": "25.08;1.4",
+            "subdirectories": true,
+            "no-autodownload": true,
+            "autodelete": false,
+            "add-ld-path": "lib",
+            "merge-dirs": "vulkan/icd.d;glvnd/egl_vendor.d;OpenCL/vendors;lib/dri;lib/d3d;vulkan/explicit_layer.d;vulkan/implicit_layer.d",
+            "download-if": "active-gl-driver",
+            "enable-if": "active-gl-driver"
+        }
+    },
     "base": "io.qt.qtwebengine.BaseApp",
     "base-version": "6.10",
     "command": "mcpelauncher-ui-qt",
@@ -42,6 +65,7 @@
         "/app/cleanup-BaseApp.sh"
     ],
     "finish-args": [
+        "--allow=multiarch",
         "--socket=fallback-x11",
         "--socket=wayland",
         "--share=network",
@@ -56,6 +80,24 @@
         "--env=QT_QPA_PLATFORMTHEME=gtk3"
     ],
     "modules": [
+        {
+            "name": "compat-i386-setup",
+            "only-arches": [
+                "x86_64"
+            ],
+            "buildsystem": "simple",
+            "build-commands": [
+                "mkdir -p /app/lib/i386-linux-gnu /app/lib/i386-linux-gnu/GL /app/lib/debug/lib/i386-linux-gnu",
+                "install -Dm644 ld.so.conf /app/etc/ld.so.conf"
+            ],
+            "sources": [
+                {
+                    "type": "inline",
+                    "contents": "/app/lib/i386-linux-gnu\n/app/lib/i386-linux-gnu/GL/lib\n",
+                    "dest-filename": "ld.so.conf"
+                }
+            ]
+        },
         {
             "name": "protobuf",
             "sources": [
@@ -158,8 +200,8 @@
                     "-DLAUNCHER_VERSIONDB_PATH=/app/share/versiondb",
                     "-DFETCHCONTENT_SOURCE_DIR_GLFW3_EXT=glfw3_ext",
                     "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
-                    "-DLAUNCHER_VERSION_NAME=v0.0.44275353468-nightly",
-                    "-DLAUNCHER_VERSION_CODE=44275353468",
+                    "-DLAUNCHER_VERSION_NAME=v2.0.0-beta",
+                    "-DLAUNCHER_VERSION_CODE=44275353469",
                     "-DLAUNCHER_CHANGE_LOG=N/A",
                     "-DLAUNCHER_VERSIONDB_URL=https://raw.githubusercontent.com/minecraft-linux/mcpelauncher-versiondb/master",
                     "-DLAUNCHER_DISABLE_DEV_MODE=OFF",
@@ -170,7 +212,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git",
-                    "commit": "779d057d9d729e492c403d4e0927006342da1dfe"
+                    "commit": "827f1b76046d0e344b11efba2f74f181f6438669"
                 },
                 {
                     "type": "git",
