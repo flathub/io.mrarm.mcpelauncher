@@ -158,8 +158,8 @@
                     "-DLAUNCHER_VERSIONDB_PATH=/app/share/versiondb",
                     "-DFETCHCONTENT_SOURCE_DIR_GLFW3_EXT=glfw3_ext",
                     "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
-                    "-DLAUNCHER_VERSION_NAME=v0.0.44275353468-nightly",
-                    "-DLAUNCHER_VERSION_CODE=44275353468",
+                    "-DLAUNCHER_VERSION_NAME=v2.0.2-beta",
+                    "-DLAUNCHER_VERSION_CODE=44275353470",
                     "-DLAUNCHER_CHANGE_LOG=N/A",
                     "-DLAUNCHER_VERSIONDB_URL=https://raw.githubusercontent.com/minecraft-linux/mcpelauncher-versiondb/master",
                     "-DLAUNCHER_DISABLE_DEV_MODE=OFF",
@@ -170,7 +170,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git",
-                    "commit": "779d057d9d729e492c403d4e0927006342da1dfe"
+                    "commit": "f2c2636d9874e413f1eb403d88eff18927b41c03"
                 },
                 {
                     "type": "git",
