@@ -160,9 +160,9 @@
                     "-DFETCHCONTENT_SOURCE_DIR_GLFW3_EXT=glfw3_ext",
                     "-DLAUNCHER_FLATPAK_CONFIG_URL=https://github.com/flathub/io.mrarm.mcpelauncher/raw/refs/heads/master/io.mrarm.mcpelauncher.json",
                     "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
-                    "-DLAUNCHER_VERSION_NAME=v1.8.5",
-                    "-DLAUNCHER_VERSION_CODE=119",
-                    "-DLAUNCHER_CHANGE_LOG=<p>Fix Minecraft 26.60 not launching, possible last minor android version supported until you need the msstore license</p>",
+                    "-DLAUNCHER_VERSION_NAME=v1.8.8",
+                    "-DLAUNCHER_VERSION_CODE=122",
+                    "-DLAUNCHER_CHANGE_LOG=<p>26.70.3 android, no compat with any later patch or chromeos at this time</p>",
                     "-DLAUNCHER_VERSIONDB_URL=https://raw.githubusercontent.com/minecraft-linux/mcpelauncher-versiondb/v1.5.x"
                 ]
             },
@@ -170,7 +170,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git",
-                    "commit": "779d057d9d729e492c403d4e0927006342da1dfe"
+                    "commit": "91a5436e42ceab23210393df91bd80c5d4fcba74"
                 },
                 {
                     "type": "git",
@@ -211,13 +211,13 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-manifest.git",
-                    "commit": "2e2ec0acc25070de486fe898df7298db888cad8c",
+                    "commit": "d79e1368df09c1461e163ccaafa432c9c19a5f85",
                     "disable-shallow-clone": true
                 },
                 {
                     "type": "git",
                     "url": "https://github.com/gabomdq/SDL_GameControllerDB",
-                    "commit": "22a98f6339abf4b6ca6cb061443a70e4f7ab252d",
+                    "commit": "7593c5fe37f730b9a0dba7f60e1cb2d22ee6e4de",
                     "dest": "gamecontrollerdb"
                 },
                 {
