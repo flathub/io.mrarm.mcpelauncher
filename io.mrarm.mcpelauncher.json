@@ -1,13 +1,13 @@
 {
     "id": "io.mrarm.mcpelauncher",
     "runtime": "org.kde.Platform",
-    "runtime-version": "6.10",
+    "runtime-version": "6.11",
     "sdk": "org.kde.Sdk",
     "sdk-extensions": [
-        "org.freedesktop.Sdk.Extension.llvm21"
+        "org.freedesktop.Sdk.Extension.llvm22"
     ],
     "base": "io.qt.qtwebengine.BaseApp",
-    "base-version": "6.10",
+    "base-version": "6.11",
     "command": "mcpelauncher-ui-qt",
     "cleanup": [
         "*.a",
@@ -170,7 +170,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git",
-                    "commit": "f2c2636d9874e413f1eb403d88eff18927b41c03"
+                    "commit": "5e684434f684071cae2113f8466890e30732589c"
                 },
                 {
                     "type": "git",
@@ -204,14 +204,14 @@
                     "-DCMAKE_CXX_FLAGS=-DNDEBUG",
                     "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
                 ],
-                "prepend-path": "/usr/lib/sdk/llvm21/bin",
-                "prepend-ld-library-path": "/usr/lib/sdk/llvm21/lib"
+                "prepend-path": "/usr/lib/sdk/llvm22/bin",
+                "prepend-ld-library-path": "/usr/lib/sdk/llvm22/lib"
             },
             "sources": [
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-manifest.git",
-                    "commit": "794188c6a4908225820cbc99ba6cb788df9d236f",
+                    "commit": "d79e1368df09c1461e163ccaafa432c9c19a5f85",
                     "disable-shallow-clone": true
                 },
                 {
