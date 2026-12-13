@@ -1,0 +1,7 @@
+{
+    "wine": "start-umu.sh",
+    "required_libs": [
+        "lib/xgameruntime/xgameruntime.dll",
+        "lib/xgameruntime.gdk.dll"
+    ]
+}

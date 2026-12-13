@@ -258,6 +258,60 @@
                     "path": "io.mrarm.mcpelauncher.desktop"
                 }
             ]
+        },
+        {
+            "name": "gdk",
+            "buildsystem": "simple",
+            "build-commands": [
+                "install -Dm644 libx_api.so /app/share/mcpelauncher/lib/native/libx_api.so",
+                "install -Dm644 xgameruntime.dll /app/share/mcpelauncher/lib/xgameruntime/xgameruntime.dll",
+                "install -Dm644 xgameruntime.gdk.dll /app/share/mcpelauncher/lib/xgameruntime/xgameruntime.gdk.dll",
+                "install -Dm644 gdk.config.json /app/share/mcpelauncher/gdk.config.json",
+                "install -Dm755 start-umu.py /app/share/mcpelauncher/start-umu.py",
+                "install -Dm755 start-umu.sh /app/share/mcpelauncher/start-umu.sh",
+                "tar -C /app/share/mcpelauncher xf GE-Proton11-17-GDK-x86_64.tar.xz",
+                "tar -C /app/share/mcpelauncher xf umu-launcher-1.4.4-zipapp.tar"
+            ],
+            "sources": [
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/x-api/releases/download/v0.0.0/libx_api.so",
+                    "sha256": "3d877c59c287b8f105afe61807bc22c56465e1455ddafc6b4637479bb1de898d"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/xgameruntime-rs/releases/download/v0.0.0/xgameruntime.gdk.dll",
+                    "sha256": "c5350b1cfd735a3ab16b11b7029c25e375e4ca0dea1c6aac2b8bad888666e175"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/xgameruntime-rs/releases/download/v0.0.0/xgameruntime.dll",
+                    "sha256": "3084806ce22175c2b20d3c8d305e9d11c5250f1e4f5b6985116d7487ba42de0c"
+                },
+                {
+                    "type": "file",
+                    "path": "gdk.config.json"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/gdk-builder/releases/download/v0.0.0/GE-Proton11-17-GDK-x86_64.tar.xz",
+                    "sha256": "60edf18439040c6ec8f9d3d16c24b00e69deecf046838bc3a81fda6278f0b5be"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/gdk-builder/releases/download/v0.0.0/start-umu.py",
+                    "sha256": "c6b593fcd602a4c1c3eafd4318f120743b2a145d1bacd7ea7ea7c9fa1818f2f0"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/Open-Wine-Components/umu-launcher/releases/download/1.4.4/umu-launcher-1.4.4-zipapp.tar",
+                    "sha256": "eb590691841f7fad3fc3ad8fd5db4ccb87849fe7948e62b28ece7a4ee48cc851"
+                },
+                {
+                    "type": "file",
+                    "path": "start-umu.sh"
+                }
+            ]
         }
     ]
 }
