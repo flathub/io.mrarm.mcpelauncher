@@ -270,7 +270,8 @@
                 "install -Dm755 start-umu.py /app/share/mcpelauncher/start-umu.py",
                 "install -Dm755 start-umu.sh /app/share/mcpelauncher/start-umu.sh",
                 "tar xf GE-Proton11-17-GDK-x86_64.tar.xz -C /app/share/mcpelauncher",
-                "tar xf umu-launcher-1.4.4-zipapp.tar -C /app/share/mcpelauncher"
+                "tar xf umu-launcher-1.4.4-zipapp.tar -C /app/share/mcpelauncher",
+                "chmod -R +rw /app/share/mcpelauncher"
             ],
             "sources": [
                 {
