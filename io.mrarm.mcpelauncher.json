@@ -269,8 +269,8 @@
                 "install -Dm644 gdk.config.json /app/share/mcpelauncher/gdk.config.json",
                 "install -Dm755 start-umu.py /app/share/mcpelauncher/start-umu.py",
                 "install -Dm755 start-umu.sh /app/share/mcpelauncher/start-umu.sh",
-                "tar -C /app/share/mcpelauncher xf GE-Proton11-17-GDK-x86_64.tar.xz",
-                "tar -C /app/share/mcpelauncher xf umu-launcher-1.4.4-zipapp.tar"
+                "tar xf GE-Proton11-17-GDK-x86_64.tar.xz -C /app/share/mcpelauncher",
+                "tar xf umu-launcher-1.4.4-zipapp.tar -C /app/share/mcpelauncher"
             ],
             "sources": [
                 {
