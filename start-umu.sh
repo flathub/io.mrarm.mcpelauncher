@@ -24,6 +24,11 @@ if [ ! -d "$PROTON_DEST" ]; then
     chmod -R a-w "$PROTON_DEST"
 fi
 
+if [ -d "$WINEPREFIX/drive_c/windows/system32" ]; then
+    cp -f /app/share/mcpelauncher/lib/xgameruntime/xgameruntime.dll "$WINEPREFIX/drive_c/windows/system32/xgameruntime.dll"
+    cp -f /app/share/mcpelauncher/lib/xgameruntime/xgameruntime.gdk.dll "$WINEPREFIX/drive_c/windows/system32/xgameruntime.gdk.dll"
+fi
+
 export WINE_EXE_FILE_MAP="${WINE_EXE_FILE_MAP}"
 export UMU_EXECUTABLE="/app/share/mcpelauncher/umu/umu-run"
 export PROTON_USE_WOW64="1"
