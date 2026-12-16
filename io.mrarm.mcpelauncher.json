@@ -269,7 +269,7 @@
                 "install -Dm644 gdk.config.json /app/share/mcpelauncher/gdk.config.json",
                 "install -Dm755 start-umu.py /app/share/mcpelauncher/start-umu.py",
                 "install -Dm755 start-umu.sh /app/share/mcpelauncher/start-umu.sh",
-                "tar xf GE-Proton11-17-GDK-x86_64.tar.xz -C /app/share/mcpelauncher",
+                "tar xf GE-Proton-11-19-5-g775c5f2d-x-api-devel.tar.gz -C /app/share/mcpelauncher",
                 "tar xf umu-launcher-1.4.4-zipapp.tar -C /app/share/mcpelauncher",
                 "chmod -R +rw /app/share/mcpelauncher"
             ],
@@ -295,8 +295,8 @@
                 },
                 {
                     "type": "file",
-                    "url": "https://github.com/minecraft-linux/gdk-builder/releases/download/v0.0.0/GE-Proton11-17-GDK-x86_64.tar.xz",
-                    "sha256": "60edf18439040c6ec8f9d3d16c24b00e69deecf046838bc3a81fda6278f0b5be"
+                    "url": "https://github.com/minecraft-linux/gdk-builder/releases/download/v0.0.2/GE-Proton-11-19-5-g775c5f2d-x-api-devel.tar.gz",
+                    "sha256": "e8626c402200ef60ccd1a8d7a5079df4ab608004dbc1c9f081350da25ef2c3f4"
                 },
                 {
                     "type": "file",

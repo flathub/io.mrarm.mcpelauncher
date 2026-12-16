@@ -1,7 +1,7 @@
 #!/usr/bin/bash
 set -e
 
-PROTON_NAME="GE-Proton11-17-x86_64"
+PROTON_NAME="GE-Proton-11-19-5-g775c5f2d-x-api-devel"
 PROTON_SRC="/app/share/mcpelauncher/$PROTON_NAME"
 DATA_DIR="${XDG_DATA_HOME:-$HOME/.local/share}"
 PROTON_DEST="$DATA_DIR/$PROTON_NAME"
