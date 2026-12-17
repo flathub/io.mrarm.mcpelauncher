@@ -1,13 +1,13 @@
 {
     "id": "io.mrarm.mcpelauncher",
     "runtime": "org.kde.Platform",
-    "runtime-version": "6.10",
+    "runtime-version": "6.11",
     "sdk": "org.kde.Sdk",
     "sdk-extensions": [
-        "org.freedesktop.Sdk.Extension.llvm21"
+        "org.freedesktop.Sdk.Extension.llvm22"
     ],
     "base": "io.qt.qtwebengine.BaseApp",
-    "base-version": "6.10",
+    "base-version": "6.11",
     "command": "mcpelauncher-ui-qt",
     "cleanup": [
         "*.a",
@@ -158,8 +158,8 @@
                     "-DLAUNCHER_VERSIONDB_PATH=/app/share/versiondb",
                     "-DFETCHCONTENT_SOURCE_DIR_GLFW3_EXT=glfw3_ext",
                     "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
-                    "-DLAUNCHER_VERSION_NAME=v0.0.44275353468-nightly",
-                    "-DLAUNCHER_VERSION_CODE=44275353468",
+                    "-DLAUNCHER_VERSION_NAME=v2.0.2-beta",
+                    "-DLAUNCHER_VERSION_CODE=44275353470",
                     "-DLAUNCHER_CHANGE_LOG=N/A",
                     "-DLAUNCHER_VERSIONDB_URL=https://raw.githubusercontent.com/minecraft-linux/mcpelauncher-versiondb/master",
                     "-DLAUNCHER_DISABLE_DEV_MODE=OFF",
@@ -170,7 +170,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git",
-                    "commit": "779d057d9d729e492c403d4e0927006342da1dfe"
+                    "commit": "5e684434f684071cae2113f8466890e30732589c"
                 },
                 {
                     "type": "git",
@@ -204,14 +204,14 @@
                     "-DCMAKE_CXX_FLAGS=-DNDEBUG",
                     "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
                 ],
-                "prepend-path": "/usr/lib/sdk/llvm21/bin",
-                "prepend-ld-library-path": "/usr/lib/sdk/llvm21/lib"
+                "prepend-path": "/usr/lib/sdk/llvm22/bin",
+                "prepend-ld-library-path": "/usr/lib/sdk/llvm22/lib"
             },
             "sources": [
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-manifest.git",
-                    "commit": "794188c6a4908225820cbc99ba6cb788df9d236f",
+                    "commit": "d79e1368df09c1461e163ccaafa432c9c19a5f85",
                     "disable-shallow-clone": true
                 },
                 {
@@ -256,6 +256,61 @@
                 {
                     "type": "file",
                     "path": "io.mrarm.mcpelauncher.desktop"
+                }
+            ]
+        },
+        {
+            "name": "gdk",
+            "buildsystem": "simple",
+            "build-commands": [
+                "install -Dm644 libx_api.so /app/share/mcpelauncher/lib/native/libx_api.so",
+                "install -Dm644 xgameruntime.dll /app/share/mcpelauncher/lib/xgameruntime/xgameruntime.dll",
+                "install -Dm644 xgameruntime.gdk.dll /app/share/mcpelauncher/lib/xgameruntime/xgameruntime.gdk.dll",
+                "install -Dm644 gdk.config.json /app/share/mcpelauncher/gdk.config.json",
+                "install -Dm755 start-umu.py /app/share/mcpelauncher/start-umu.py",
+                "install -Dm755 start-umu.sh /app/share/mcpelauncher/start-umu.sh",
+                "tar xf GE-Proton-11-19-5-g775c5f2d-x-api-devel.tar.gz -C /app/share/mcpelauncher",
+                "tar xf umu-launcher-1.4.4-zipapp.tar -C /app/share/mcpelauncher",
+                "chmod -R +rw /app/share/mcpelauncher"
+            ],
+            "sources": [
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/x-api/releases/download/v0.0.0/libx_api.so",
+                    "sha256": "3d877c59c287b8f105afe61807bc22c56465e1455ddafc6b4637479bb1de898d"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/xgameruntime-rs/releases/download/v0.0.0/xgameruntime.gdk.dll",
+                    "sha256": "c5350b1cfd735a3ab16b11b7029c25e375e4ca0dea1c6aac2b8bad888666e175"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/xgameruntime-rs/releases/download/v0.0.0/xgameruntime.dll",
+                    "sha256": "3084806ce22175c2b20d3c8d305e9d11c5250f1e4f5b6985116d7487ba42de0c"
+                },
+                {
+                    "type": "file",
+                    "path": "gdk.config.json"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/gdk-builder/releases/download/v0.0.2/GE-Proton-11-19-5-g775c5f2d-x-api-devel.tar.gz",
+                    "sha256": "e8626c402200ef60ccd1a8d7a5079df4ab608004dbc1c9f081350da25ef2c3f4"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/minecraft-linux/gdk-builder/releases/download/v0.0.0/start-umu.py",
+                    "sha256": "c6b593fcd602a4c1c3eafd4318f120743b2a145d1bacd7ea7ea7c9fa1818f2f0"
+                },
+                {
+                    "type": "file",
+                    "url": "https://github.com/Open-Wine-Components/umu-launcher/releases/download/1.4.4/umu-launcher-1.4.4-zipapp.tar",
+                    "sha256": "eb590691841f7fad3fc3ad8fd5db4ccb87849fe7948e62b28ece7a4ee48cc851"
+                },
+                {
+                    "type": "file",
+                    "path": "start-umu.sh"
                 }
             ]
         }
