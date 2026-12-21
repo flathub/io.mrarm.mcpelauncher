@@ -170,7 +170,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git",
-                    "commit": "5e684434f684071cae2113f8466890e30732589c"
+                    "commit": "3b5a5d16153e5b26b5790965d0b649ab5515b4d9"
                 },
                 {
                     "type": "git",
@@ -211,7 +211,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-manifest.git",
-                    "commit": "d79e1368df09c1461e163ccaafa432c9c19a5f85",
+                    "commit": "f2c0c9428e1dd1f0ec2a0db930b555eb2970d579",
                     "disable-shallow-clone": true
                 },
                 {
