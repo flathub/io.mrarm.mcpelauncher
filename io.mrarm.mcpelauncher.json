@@ -6,6 +6,14 @@
     "sdk-extensions": [
         "org.freedesktop.Sdk.Extension.llvm22"
     ],
+    "add-extensions": {
+        "io.mrarm.mcpelauncher.gdk": {
+            "directory": "share/mcpelauncher/gdk",
+            "subdirectories": true,
+            "no-autodownload": true,
+            "autodelete": true
+        }
+    },
     "base": "io.qt.qtwebengine.BaseApp",
     "base-version": "6.11",
     "command": "mcpelauncher-ui-qt",
@@ -263,15 +271,15 @@
             "name": "gdk",
             "buildsystem": "simple",
             "build-commands": [
-                "install -Dm644 libx_api.so /app/share/mcpelauncher/lib/native/libx_api.so",
-                "install -Dm644 xgameruntime.dll /app/share/mcpelauncher/lib/xgameruntime/xgameruntime.dll",
-                "install -Dm644 xgameruntime.gdk.dll /app/share/mcpelauncher/lib/xgameruntime/xgameruntime.gdk.dll",
-                "install -Dm644 gdk.config.json /app/share/mcpelauncher/gdk.config.json",
-                "install -Dm755 start-umu.py /app/share/mcpelauncher/start-umu.py",
-                "install -Dm755 start-umu.sh /app/share/mcpelauncher/start-umu.sh",
-                "tar xf GE-Proton-11-19-5-g775c5f2d-x-api-devel.tar.gz -C /app/share/mcpelauncher",
-                "tar xf umu-launcher-1.4.4-zipapp.tar -C /app/share/mcpelauncher",
-                "chmod -R +rw /app/share/mcpelauncher"
+                "install -Dm644 libx_api.so /app/share/mcpelauncher/gdk/lib/native/libx_api.so",
+                "install -Dm644 xgameruntime.dll /app/share/mcpelauncher/gdk/lib/xgameruntime/xgameruntime.dll",
+                "install -Dm644 xgameruntime.gdk.dll /app/share/mcpelauncher/gdk/lib/xgameruntime/xgameruntime.gdk.dll",
+                "install -Dm644 gdk.config.json /app/share/mcpelauncher/gdk/gdk.config.json",
+                "install -Dm755 start-umu.py /app/share/mcpelauncher/gdk/start-umu.py",
+                "install -Dm755 start-umu.sh /app/share/mcpelauncher/gdk/start-umu.sh",
+                "tar xf GE-Proton-11-19-5-g775c5f2d-x-api-devel.tar.gz -C /app/share/mcpelauncher/gdk",
+                "tar xf umu-launcher-1.4.4-zipapp.tar -C /app/share/mcpelauncher/gdk",
+                "chmod -R +rw /app/share/mcpelauncher/gdk"
             ],
             "sources": [
                 {
