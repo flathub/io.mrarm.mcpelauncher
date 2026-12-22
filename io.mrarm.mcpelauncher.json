@@ -279,7 +279,11 @@
                 "install -Dm755 start-umu.sh /app/share/mcpelauncher/gdk/start-umu.sh",
                 "tar xf GE-Proton-11-19-5-g775c5f2d-x-api-devel.tar.gz -C /app/share/mcpelauncher/gdk",
                 "tar xf umu-launcher-1.4.4-zipapp.tar -C /app/share/mcpelauncher/gdk",
-                "chmod -R +rw /app/share/mcpelauncher/gdk"
+                "chmod -R +rw /app/share/mcpelauncher/gdk",
+                "mkdir -p /app/share/mcpelauncher/lib/native",
+                "ln -s /app/share/mcpelauncher/gdk/gdk.config.json /app/share/mcpelauncher/gdk.config.json",
+                "ln -s /app/share/mcpelauncher/gdk/gdk.config.json /app/share/mcpelauncher/gdk.config.json",
+                "ln -s /app/share/mcpelauncher/gdk/lib/native/libx_api.so /app/share/mcpelauncher/lib/native/libx_api.so"
             ],
             "sources": [
                 {
