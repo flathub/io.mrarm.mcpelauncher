@@ -9,7 +9,7 @@
     "add-extensions": {
         "io.mrarm.mcpelauncher.gdk": {
             "directory": "share/mcpelauncher/gdk",
-            "subdirectories": true,
+            "bundle": true,
             "no-autodownload": true,
             "autodelete": true
         }
