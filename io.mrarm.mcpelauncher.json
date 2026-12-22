@@ -282,7 +282,6 @@
                 "chmod -R +rw /app/share/mcpelauncher/gdk",
                 "mkdir -p /app/share/mcpelauncher/lib/native",
                 "ln -s /app/share/mcpelauncher/gdk/gdk.config.json /app/share/mcpelauncher/gdk.config.json",
-                "ln -s /app/share/mcpelauncher/gdk/gdk.config.json /app/share/mcpelauncher/gdk.config.json",
                 "ln -s /app/share/mcpelauncher/gdk/lib/native/libx_api.so /app/share/mcpelauncher/lib/native/libx_api.so"
             ],
             "sources": [
