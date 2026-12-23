@@ -4,6 +4,7 @@ set -e
 PROTON_NAME="GE-Proton-11-19-5-g775c5f2d-x-api-devel"
 PROTON_SRC="/app/share/mcpelauncher/gdk/$PROTON_NAME"
 DATA_DIR="${XDG_DATA_HOME:-$HOME/.local/share}"
+# /run/parent is auto mounted for flatpak nested sandbox
 PROTON_DEST="/run/parent/$PROTON_SRC"
 
 # PROTON_DEST must not be a symlink itself, then just symlink all host umu demands
@@ -32,19 +33,19 @@ if [ -d "$WINEPREFIX/drive_c/windows/system32" ]; then
     XXRT="/app/share/mcpelauncher/gdk/lib/xgameruntime/xgameruntime.gdk.dll"
     XXRT_DST="$WINEPREFIX/drive_c/windows/system32/xgameruntime.gdk.dll"
     if [ ! "$(readlink "$XRT_DST")" = "/run/parent$XRT" ] || [ ! "$(readlink "$XXRT_DST")" = "/run/parent$XXRT" ]; then
-    	rm -rf "$XRT_DST" || :
-    	rm -rf "$XXRT_DST" || :
-	ln -s "/run/parent$XRT" "$XRT_DST"
-	ln -s "/run/parent$XXRT" "$XXRT_DST"
+        rm -rf "$XRT_DST" || :
+        rm -rf "$XXRT_DST" || :
+        ln -s "/run/parent$XRT" "$XRT_DST"
+        ln -s "/run/parent$XXRT" "$XXRT_DST"
     fi
     
     # GameInputRedist dependency workaround for installer freeze in current used proton
     parent=$(dirname "$1")
     if [ -f "$parent/Installers/GameInputRedist.msi" ] && ! [ -f "$WINEPREFIX/drive_c/windows/system32/GameInputRedist.dll" ]; then
-    	rm -rf "$WINEPREFIX/drive_c/mcpelauncher-gameinput-installer"
-    	mkdir "$WINEPREFIX/drive_c/mcpelauncher-gameinput-installer"
-    	cp "$parent/Installers/GameInputRedist.msi" "$WINEPREFIX/drive_c/mcpelauncher-gameinput-installer/"
-	/app/share/mcpelauncher/gdk/start-umu.py cmd /c msiexec /a 'C:\mcpelauncher-gameinput-installer\GameInputRedist.msi' /qn 'TARGETDIR=C:\mcpelauncher-gameinput-installer\install' '&&' dir 'C:\mcpelauncher-gameinput-installer\install\Microsoft GameInput\x64' '&&' copy 'C:\mcpelauncher-gameinput-installer\install\Microsoft GameInput\x64\*' 'C:\windows\system32\'
+        rm -rf "$WINEPREFIX/drive_c/mcpelauncher-gameinput-installer"
+        mkdir "$WINEPREFIX/drive_c/mcpelauncher-gameinput-installer"
+        cp "$parent/Installers/GameInputRedist.msi" "$WINEPREFIX/drive_c/mcpelauncher-gameinput-installer/"
+        /app/share/mcpelauncher/gdk/start-umu.py cmd /c msiexec /a 'C:\mcpelauncher-gameinput-installer\GameInputRedist.msi' /qn 'TARGETDIR=C:\mcpelauncher-gameinput-installer\install' '&&' dir 'C:\mcpelauncher-gameinput-installer\install\Microsoft GameInput\x64' '&&' copy 'C:\mcpelauncher-gameinput-installer\install\Microsoft GameInput\x64\*' 'C:\windows\system32\'
     fi
 fi
 
