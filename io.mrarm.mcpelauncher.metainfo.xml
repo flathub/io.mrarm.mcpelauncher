@@ -54,6 +54,13 @@
         <content_attribute id="money-purchasing">intense</content_attribute>
     </content_rating>
     <releases>
+        <release version="v1.8.9" date="2026-12-23">
+            <description>
+                <p>26.71 arm64/x86_64 + eventually also chromeos variants</p>
+                <p>fix keyboard input not working in old releases as of v1.8.0</p>
+                <p>Make scroll wheel a bit more smooth and fine grained</p>
+            </description>
+        </release>
         <release version="v1.8.8" date="2026-12-09">
             <description>
                 <p>26.70.3 android, no compat with any later patch or chromeos at this time</p>
