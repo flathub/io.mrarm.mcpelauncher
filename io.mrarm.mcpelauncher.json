@@ -287,8 +287,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://github.com/minecraft-linux/x-api/releases/download/v0.0.0/libx_api.so",
-                    "sha256": "3d877c59c287b8f105afe61807bc22c56465e1455ddafc6b4637479bb1de898d"
+                    "url": "https://github.com/minecraft-linux/x-api/releases/download/v0.0.1/libx_api.so",
+                    "sha256": "20b776d92dd74fa3eae1ad4e5ea015a32834089fe26a5de2443f2a91d085ab52"
                 },
                 {
                     "type": "file",
