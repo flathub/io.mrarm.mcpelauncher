@@ -160,9 +160,9 @@
                     "-DFETCHCONTENT_SOURCE_DIR_GLFW3_EXT=glfw3_ext",
                     "-DLAUNCHER_FLATPAK_CONFIG_URL=https://github.com/flathub/io.mrarm.mcpelauncher/raw/refs/heads/master/io.mrarm.mcpelauncher.json",
                     "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
-                    "-DLAUNCHER_VERSION_NAME=v1.8.8",
-                    "-DLAUNCHER_VERSION_CODE=122",
-                    "-DLAUNCHER_CHANGE_LOG=<p>26.70.3 android, no compat with any later patch or chromeos at this time</p>",
+                    "-DLAUNCHER_VERSION_NAME=v1.8.9",
+                    "-DLAUNCHER_VERSION_CODE=123",
+                    "-DLAUNCHER_CHANGE_LOG=<p>26.71 arm64/x86_64 + eventually also chromeos variants</p><p>fix keyboard input not working in old releases as of v1.8.0</p><p>Make scroll wheel a bit more smooth and fine grained</p>",
                     "-DLAUNCHER_VERSIONDB_URL=https://raw.githubusercontent.com/minecraft-linux/mcpelauncher-versiondb/v1.5.x"
                 ]
             },
@@ -170,7 +170,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git",
-                    "commit": "91a5436e42ceab23210393df91bd80c5d4fcba74"
+                    "commit": "7a9fddfb23883280f930cd195b4e652fc9c25419"
                 },
                 {
                     "type": "git",
@@ -211,13 +211,13 @@
                 {
                     "type": "git",
                     "url": "https://github.com/minecraft-linux/mcpelauncher-manifest.git",
-                    "commit": "d79e1368df09c1461e163ccaafa432c9c19a5f85",
+                    "commit": "f2c0c9428e1dd1f0ec2a0db930b555eb2970d579",
                     "disable-shallow-clone": true
                 },
                 {
                     "type": "git",
                     "url": "https://github.com/gabomdq/SDL_GameControllerDB",
-                    "commit": "7593c5fe37f730b9a0dba7f60e1cb2d22ee6e4de",
+                    "commit": "3fcd764d7663159540146fc2840e044938581c1e",
                     "dest": "gamecontrollerdb"
                 },
                 {
